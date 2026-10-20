@@ -33,6 +33,8 @@ export type ArtistFull = ArtistCard & {
   awards?: string[];
   teaching?: string[];
   press?: PressEntry[];
+  seo?: { metaTitle?: string; metaDescription?: string };
+  articles?: { title: string; slug: string; date: string }[];
 };
 
 export const ARTICLE_CATEGORIES = [

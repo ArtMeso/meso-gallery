@@ -130,6 +130,28 @@ export const artist = defineType({
       type: "boolean",
       initialValue: false,
     }),
+    defineField({
+      name: "seo",
+      title: "SEO",
+      type: "object",
+      description:
+        "Optional. Overrides the Google title and description. Without it the title is the artist's name and the description is the practice statement.",
+      fields: [
+        {
+          name: "metaTitle",
+          type: "string",
+          title: "Meta title",
+          description: "Keep under ~46 characters — \" — MeSo Ventures\" is appended.",
+        },
+        {
+          name: "metaDescription",
+          type: "text",
+          rows: 2,
+          title: "Meta description",
+          description: "Under 160 characters.",
+        },
+      ],
+    }),
   ],
   preview: {
     select: { title: "name", subtitle: "discipline", media: "portrait" },

@@ -29,8 +29,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!artist) return {};
 
   return pageMetadata({
-    title: artist.name,
+    title: artist.seo?.metaTitle || artist.name,
     description:
+      artist.seo?.metaDescription ||
       artist.practice ||
       `${artist.name}${artist.location ? `, ${artist.location}` : ""} — represented by MeSo Ventures.`,
     path: `/artists/${artist.slug}`,
@@ -232,6 +233,32 @@ export default async function ArtistPage({ params }: Props) {
                 </div>
               );
             })()}
+          </div>
+        ) : null}
+
+        {/* Articles that list this artist under relatedArtists. The article
+            pages already link here; this closes the loop so the artist page
+            and its editorial coverage reinforce each other in search. */}
+        {artist.articles && artist.articles.length > 0 ? (
+          <div className="mt-24 border-t border-mist pt-16">
+            <h2 className="mb-10 font-serif text-2xl italic font-light text-ink">
+              In MeSo Mag
+            </h2>
+            <ul className="space-y-4 font-sans text-sm font-light text-ink/70">
+              {artist.articles.map((entry) => (
+                <li key={entry.slug} className="flex gap-4">
+                  <span className="w-16 shrink-0 text-stone">
+                    {format(new Date(entry.date), "yyyy")}
+                  </span>
+                  <Link
+                    href={`/magazine/${entry.slug}`}
+                    className="hover:text-ink underline underline-offset-4"
+                  >
+                    {entry.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         ) : null}
 

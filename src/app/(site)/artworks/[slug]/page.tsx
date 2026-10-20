@@ -15,9 +15,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!artwork) return {};
 
   const title = `${artwork.title} — ${artwork.artist}`;
+  // Lead with this work's own facts. The sheet's Bio column is the artist's
+  // bio, identical on every work by them, so using it alone gave all of an
+  // artist's artwork pages the same description in search results.
+  const facts = [
+    `${artwork.title} by ${artwork.artist}${artwork.year ? `, ${artwork.year}` : ""}.`,
+    [artwork.mediumFull || artwork.medium, artwork.dims].filter(Boolean).join(", "),
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const withPeriod = /[.!?]$/.test(facts) ? facts : `${facts}.`;
   const description = artwork.bio
-    ? artwork.bio.slice(0, 200)
-    : `${artwork.title} by ${artwork.artist}, ${artwork.year}. ${artwork.mediumFull || artwork.medium}.`;
+    ? `${withPeriod} ${artwork.bio}`.slice(0, 158).replace(/\s+\S*$/, "") + "…"
+    : withPeriod;
 
   return pageMetadata({
     title,

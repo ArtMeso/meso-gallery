@@ -33,7 +33,13 @@ export const artistBySlugQuery = groq`
     collections,
     awards,
     teaching,
-    press
+    press,
+    seo,
+    "articles": *[_type == "article" && references(^._id)] | order(date desc) {
+      title,
+      "slug": slug.current,
+      date
+    }
   }
 `;
 
