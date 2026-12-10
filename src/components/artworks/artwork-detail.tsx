@@ -54,6 +54,12 @@ export function ArtworkDetail({ artwork }: { artwork: Artwork }) {
               <dd>{artwork.type}</dd>
             </div>
           ) : null}
+          {artwork.mpNumber ? (
+            <div className="flex gap-2">
+              <dt className="w-28 shrink-0 text-stone">Catalogue No.</dt>
+              <dd>{artwork.mpNumber}</dd>
+            </div>
+          ) : null}
         </dl>
 
         <p className="mt-6 font-sans text-xs font-light uppercase tracking-widest text-stone">

@@ -21,6 +21,7 @@ export type Artwork = {
   currency: string;
   bio: string;
   imageUrl: string;
+  mpNumber: string;
 };
 
 // Sheet header names, normalised (lowercased, spaces stripped) -> lookup key
@@ -39,6 +40,7 @@ const COLUMN_MAP: Record<string, keyof Artwork | "skip"> = {
   currency: "currency",
   bio: "bio",
   imageurl: "imageUrl",
+  mpnumber: "mpNumber",
 };
 
 function normaliseHeader(header: string) {
@@ -81,6 +83,7 @@ function toArtwork(record: Record<string, string>, index: number): Artwork {
     currency: mapped.currency ?? "",
     bio: mapped.bio ?? "",
     imageUrl: mapped.imageUrl ?? "",
+    mpNumber: mapped.mpNumber ?? "",
   };
 }
 

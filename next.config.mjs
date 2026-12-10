@@ -142,6 +142,49 @@ const nextConfig = {
         destination: "/magazine",
         permanent: true,
       },
+      // Short /qr/mp26xx links printed on gallery labels for Carried Ground
+      // (Mary Pye, Abode Bombay, Sept-Oct 2026), so the physical QR code never
+      // has to change even if an artwork's slug or url structure does later.
+      // Temporary (307), not permanent: these point at artwork pages whose
+      // slugs could change (e.g. if a title is edited in the artworks sheet),
+      // and a 307 won't get cached by browsers/crawlers the way a 308 would.
+      // Next passes through unmatched query params (e.g. ?src=abode-label)
+      // to the destination automatically.
+      {
+        source: "/qr/mp2601",
+        destination: "/artworks/mary-pye-overexposure",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2602",
+        destination: "/artworks/mary-pye-air-intake",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2604",
+        destination: "/artworks/mary-pye-an-erratic-rhythm",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2605",
+        destination: "/artworks/mary-pye-unsteady-footsteps-at-4-40pm",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2606",
+        destination: "/artworks/mary-pye-6-03am-senses",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2607",
+        destination: "/artworks/mary-pye-1-15pm-air",
+        permanent: false,
+      },
+      {
+        source: "/qr/mp2608",
+        destination: "/artworks/mary-pye-dust-and-ochre",
+        permanent: false,
+      },
     ];
   },
 };
