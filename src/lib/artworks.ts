@@ -149,6 +149,7 @@ const CURRENCY_SYMBOLS: Record<string, string> = {
   USD: "$",
   EUR: "€",
   AED: "AED ",
+  INR: "₹",
 };
 
 export function formatPrice(price: number | null, currency: string): string {

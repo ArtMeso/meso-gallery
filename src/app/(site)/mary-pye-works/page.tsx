@@ -20,7 +20,6 @@ const WORK_ORDER = [
   "Air intake",
   "Overexposure",
   "1:15pm air",
-  "Crowd pulse",
   "An erratic rhythm",
   "6:03am senses",
 ];

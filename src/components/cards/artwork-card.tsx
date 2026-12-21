@@ -24,6 +24,9 @@ export function ArtworkCard({ artwork }: { artwork: Artwork }) {
           {artwork.artist}
           {artwork.year ? `, ${artwork.year}` : ""}
         </p>
+        {artwork.dims ? (
+          <p className="font-sans text-xs font-light text-ink/50">{artwork.dims}</p>
+        ) : null}
         <p className="font-sans text-xs font-light uppercase tracking-widest text-stone">
           {formatPrice(artwork.price, artwork.currency)}
         </p>
