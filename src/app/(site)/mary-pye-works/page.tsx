@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { ArtworkCard } from "@/components/cards/artwork-card";
@@ -47,27 +48,41 @@ export default async function MaryPyeWorksPage() {
   return (
     <div className="py-16">
       <Container>
-        <p className="eyebrow mb-4">Mary Pye</p>
-        <h1 className="font-serif text-4xl italic font-light text-ink sm:text-5xl">
-          Selected Works
-        </h1>
-        <p className="mt-6 max-w-xl font-sans text-sm font-light leading-relaxed text-ink/70">
-          Mary Pye (b. 2001; Manchester, UK) is a painter whose meditative,
-          layered works are shaped by stillness and sustained attention.
-          Working through a slow rhythm of deposition and erosion, she builds
-          surfaces through repeated gestures—laying down pigment, shifting it,
-          withdrawing it, and allowing it to settle over time. Each painting
-          becomes a form of quiet listening: to what arrives, what lingers,
-          and what chooses to remain unseen.
-        </p>
-        <p className="mt-4 max-w-xl font-sans text-sm font-light leading-relaxed text-ink/70">
-          This body of work was made during the FAACII Artist Residency India
-          2026, the five-week residency run between Abode Bombay in Colaba,
-          Mumbai, and Abode Jaipur.
-        </p>
-        <Button href="/artists/mary-pye" variant="text" className="mt-4">
-          More about the artist
-        </Button>
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-start">
+          <div className="relative aspect-[4/5] w-full overflow-hidden bg-card">
+            <Image
+              src="/images/mary-pye-studio-portrait.jpg"
+              alt="Mary Pye in her studio"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <div>
+            <p className="eyebrow mb-4">Mary Pye</p>
+            <h1 className="font-serif text-4xl italic font-light text-ink sm:text-5xl">
+              Selected Works
+            </h1>
+            <p className="mt-6 max-w-xl font-sans text-sm font-light leading-relaxed text-ink/70">
+              Mary Pye (b. 2001; Manchester, UK) is a painter whose
+              meditative, layered works are shaped by stillness and sustained
+              attention. Working through a slow rhythm of deposition and
+              erosion, she builds surfaces through repeated gestures—laying
+              down pigment, shifting it, withdrawing it, and allowing it to
+              settle over time. Each painting becomes a form of quiet
+              listening: to what arrives, what lingers, and what chooses to
+              remain unseen.
+            </p>
+            <p className="mt-4 max-w-xl font-sans text-sm font-light leading-relaxed text-ink/70">
+              This body of work was made during the FAACII Artist Residency
+              India 2026, the five-week residency run between Abode Bombay in
+              Colaba, Mumbai, and Abode Jaipur.
+            </p>
+            <Button href="/artists/mary-pye" variant="text" className="mt-4">
+              More about the artist
+            </Button>
+          </div>
+        </div>
 
         {artist?.education && artist.education.length > 0 ? (
           <div className="mt-16 border-t border-mist pt-16">
