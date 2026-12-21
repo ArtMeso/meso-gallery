@@ -185,6 +185,11 @@ const nextConfig = {
         destination: "/artworks/mary-pye-dust-and-ochre",
         permanent: false,
       },
+      {
+        source: "/qr/mary-pye-works",
+        destination: "/mary-pye-works",
+        permanent: false,
+      },
     ];
   },
 };
