@@ -8,7 +8,7 @@ const RSVP_FORM_EMBED_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSdaJNTD9NKqmatUCnIKqDh6UvvFWnpyguQzPme-gd8KYsii6A/viewform?embedded=true";
 
 const ARTISTS = [
-  "Tiyana Mitchell",
+  "Tiyana Abdelhadi Mitchell",
   "Mary Pye",
   "Conor Murgatroyd",
   "Parnika Mittal",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "The Inherited Surface — Private View",
     description:
-      "RSVP for the opening of The Inherited Surface, a group exhibition by Tiyana Mitchell, Mary Pye, Conor Murgatroyd, Parnika Mittal and Somya Satsangi.",
+      "RSVP for the opening of The Inherited Surface, a group exhibition by Tiyana Abdelhadi Mitchell, Mary Pye, Conor Murgatroyd, Parnika Mittal and Somya Satsangi.",
     path: "/events/the-inherited-surface",
   }),
   // Private view invite — not for search engines.
@@ -35,9 +35,9 @@ export default function TheInheritedSurfaceEventPage() {
           The Inherited Surface
         </h1>
         <p className="mt-6 max-w-xl font-sans text-sm font-light leading-relaxed text-ink/70">
-          A group exhibition featuring new work by Tiyana Mitchell, Mary Pye,
-          Conor Murgatroyd, Parnika Mittal and Somya Satsangi. Join us for the
-          opening evening.
+          A group exhibition featuring new work by Tiyana Abdelhadi Mitchell,
+          Mary Pye, Conor Murgatroyd, Parnika Mittal and Somya Satsangi. Join
+          us for the opening evening.
         </p>
 
         <dl className="mt-10 grid grid-cols-1 gap-6 border-t border-mist pt-8 sm:grid-cols-2">

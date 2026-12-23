@@ -329,8 +329,8 @@ export default async function AboutPage() {
                   Summer Brunch &amp; Private Walkthrough
                 </Link>
                 <p className="mt-1 font-sans text-xs font-light leading-relaxed text-ink/70">
-                  What Light Remains by Tiyana Mitchell, at the Bulgari
-                  London flagship.
+                  What Light Remains by Tiyana Abdelhadi Mitchell, at the
+                  Bulgari London flagship.
                 </p>
               </div>
             </div>
@@ -367,7 +367,7 @@ export default async function AboutPage() {
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-sm bg-card">
                   <Image
                     src="https://cdn.sanity.io/images/jncu3emy/production/1bfa30cc713178fadc172447ecd317c122a4d18c-3000x2955.jpg?w=600&h=800&fit=crop&auto=format"
-                    alt="Tiyana Mitchell Bvlgari Exhibition 2026 What Light Remains"
+                    alt="Tiyana Abdelhadi Mitchell Bvlgari Exhibition 2026 What Light Remains"
                     fill
                     sizes="(min-width: 640px) 33vw, 100vw"
                     className="object-cover"
@@ -382,7 +382,7 @@ export default async function AboutPage() {
                   What Light Remains
                 </a>
                 <p className="mt-1 font-sans text-xs font-light text-ink/70">
-                  Tiyana Mitchell
+                  Tiyana Abdelhadi Mitchell
                 </p>
               </div>
               <div>
